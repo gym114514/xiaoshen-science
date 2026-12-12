@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" width="640" height="800">
+  <title>小深 · 人间形态吉祥物（v3 第二版手工描线）</title>
+  <desc>扁平线条 Q 版：蓝色鲸鱼连体衣 + 圆框眼镜 + 放大镜，头身比约 2.4，白底。2026-11-26 第二版（v1 备份为 mascot-v1.svg）。</desc>
+
+  <!-- 白底 -->
+  <rect width="640" height="800" fill="#FFFFFF"/>
+
+  <g stroke="#1F4258" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- 背后鲸尾（往身后错开，不和放大镜重叠） -->
+    <path d="M 436 620 C 500 592 556 618 572 666 C 538 666 518 648 500 654 C 526 688 518 722 486 732 C 484 704 462 690 438 676 Z" fill="#4FB3D9"/>
+
+    <!-- 身体：鲸鱼连体衣（拉长，配合 2.5 头身） -->
+    <path d="M 320 350 C 410 350 452 418 452 500 C 452 610 410 700 320 700 C 230 700 188 610 188 500 C 188 418 230 350 320 350 Z" fill="#4FB3D9"/>
+
+    <!-- 米白肚子 -->
+    <ellipse cx="320" cy="545" rx="90" ry="80" fill="#FFF6E5"/>
+
+    <!-- 腿 + 鳍状脚 -->
+    <path d="M 276 692 C 266 726 272 756 300 762 C 308 744 302 720 294 692 Z" fill="#4FB3D9"/>
+    <path d="M 364 692 C 374 726 368 756 340 762 C 332 744 338 720 346 692 Z" fill="#4FB3D9"/>
+
+    <!-- 手臂 + 鳍状袖口 -->
+    <path d="M 196 455 C 160 472 142 512 160 542 C 182 534 198 514 208 490 Z" fill="#4FB3D9"/>
+    <path d="M 444 455 C 480 472 498 512 480 542 C 458 534 442 514 432 490 Z" fill="#4FB3D9"/>
+
+    <!-- 兜帽（鲸鱼头） -->
+    <path d="M 320 84 C 430 84 486 154 486 246 C 486 310 442 356 388 368 C 352 378 288 378 252 368 C 198 356 154 310 154 246 C 154 154 210 84 320 84 Z" fill="#4FB3D9"/>
+
+    <!-- 兜帽顶小背鳍 -->
+    <path d="M 292 86 C 306 58 342 56 356 84 Z" fill="#3FA0C6"/>
+
+    <!-- 兜帽鲸鱼豆豆眼 -->
+    <circle cx="205" cy="172" r="12" fill="#1F4258" stroke="none"/>
+    <circle cx="435" cy="172" r="12" fill="#1F4258" stroke="none"/>
+
+    <!-- 兜帽内白边（脸洞） -->
+    <path d="M 228 218 C 258 180 382 180 412 218 C 434 278 416 372 320 372 C 224 372 206 278 228 218 Z" fill="#FFF6E5"/>
+
+    <!-- 脸 -->
+    <path d="M 236 224 C 264 190 376 190 404 224 C 424 278 408 364 320 364 C 232 364 216 278 236 224 Z" fill="#FFE9D6"/>
+
+    <!-- 蓝发刘海 -->
+    <path d="M 230 232 C 244 184 396 184 410 232 C 394 214 378 226 368 248 C 354 222 338 234 326 252 C 312 228 296 228 284 250 C 272 224 258 220 230 232 Z" fill="#2E7FB0"/>
+
+    <!-- 圆框眼镜 -->
+    <circle cx="270" cy="290" r="40" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="370" cy="290" r="40" fill="#FFFFFF" fill-opacity="0.5"/>
+    <circle cx="270" cy="290" r="40" fill="none"/>
+    <circle cx="370" cy="290" r="40" fill="none"/>
+    <path d="M 310 286 C 318 281 322 281 330 286" fill="none"/>
+    <path d="M 230 286 C 216 282 208 276 200 268" fill="none"/>
+    <path d="M 410 286 C 424 282 432 276 440 268" fill="none"/>
+
+    <!-- 眼睛 + 高光 -->
+    <ellipse cx="270" cy="292" rx="12" ry="15" fill="#1F4258" stroke="none"/>
+    <ellipse cx="370" cy="292" rx="12" ry="15" fill="#1F4258" stroke="none"/>
+    <circle cx="274" cy="286" r="4" fill="#FFFFFF" stroke="none"/>
+    <circle cx="374" cy="286" r="4" fill="#FFFFFF" stroke="none"/>
+
+    <!-- 腮红 -->
+    <ellipse cx="218" cy="324" rx="18" ry="10" fill="#F7A8A0" stroke="none" opacity="0.8"/>
+    <ellipse cx="422" cy="324" rx="18" ry="10" fill="#F7A8A0" stroke="none" opacity="0.8"/>
+
+    <!-- 嘴 + 单边小虎牙 -->
+    <path d="M 306 330 C 314 342 326 342 334 330" fill="none" stroke-width="5"/>
+    <path d="M 326 336 L 334 336 L 330 347 Z" fill="#FFFFFF" stroke-width="3"/>
+
+    <!-- 右手（握住放大镜柄） -->
+    <circle cx="472" cy="518" r="17" fill="#4FB3D9"/>
+
+    <!-- 放大镜 -->
+    <path d="M 500 484 L 476 514" fill="none" stroke="#2E7FB0" stroke-width="16"/>
+    <circle cx="524" cy="452" r="38" fill="#CFEFF9" fill-opacity="0.8"/>
+    <circle cx="524" cy="452" r="38" fill="none" stroke-width="9" stroke="#2E7FB0"/>
+    <path d="M 506 428 A 26 26 0 0 1 530 424" fill="none" stroke="#FFFFFF" stroke-width="7" opacity="0.95"/>
+  </g>
+</svg>

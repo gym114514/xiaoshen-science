@@ -1,0 +1,11 @@
+node_modules/
+output/
+*.wav
+*.mp3
+*.log
+cookies.json
+cookies*.json
+.env
+.env.*
+.DS_Store
+Thumbs.db
