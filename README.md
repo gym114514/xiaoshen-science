@@ -19,8 +19,12 @@
 | 条目 | 判定 | 一句话结论 |
 |---|---|---|
 | [电梯「下坠保命法」是真的吗？](entries/elevator-free-fall-jump.md) | 谣言 | 电梯极少自由落体；就算真坠，起跳也抵消不了冲击 |
+| [手机放枕边会致癌吗？](entries/phone-radiation-bedside.md) | 谣言 | 手机是非电离辐射，能量远低于伤细胞的程度 |
 | [微波炉里放金属会怎样？](entries/microwave-metal-spark.md) | 半真半假 | 不是「金属都不能放」，是尖角会打火 |
 | [隔夜菜，到底能不能吃？](entries/leftovers-night.md) | 半真半假 | 毒性看剂量和储存条件：冷藏两天内、吃前热透就安全 |
+| [飞机舷窗为什么是圆的？](entries/airplane-window-round.md) | 属实 | 方角处应力集中开裂；圆角 + 呼吸孔是血的教训换来的规范 |
+| [地铁车窗为什么封死？](entries/subway-window-sealed.md) | 属实 | 隧道压力波要密封挡住；重庆单轨是例外 |
+| [养一条鱼一年要多少斤米？](entries/fish-rice-cost.md) | 属实 | 数据实验：110 斤米 ≈ 330 元/年，换算口径写清了 |
 
 > 判定只用四种：**谣言 / 属实 / 半真半假 / 证据不足**。
 
