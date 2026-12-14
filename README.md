@@ -25,6 +25,7 @@
 | [飞机舷窗为什么是圆的？](entries/airplane-window-round.md) | 属实 | 方角处应力集中开裂；圆角 + 呼吸孔是血的教训换来的规范 |
 | [地铁车窗为什么封死？](entries/subway-window-sealed.md) | 属实 | 隧道压力波要密封挡住；重庆单轨是例外 |
 | [养一条鱼一年要多少斤米？](entries/fish-rice-cost.md) | 属实 | 数据实验：110 斤米 ≈ 330 元/年，换算口径写清了 |
+| [反复烧开的水（千滚水）能喝吗？](entries/repeated-boiled-water.md) | 谣言 | 亚硝酸盐只微升（0.02–0.04 mg/L），远低于 1 mg/L 限值；现烧现喝更好 |
 
 > 判定只用四种：**谣言 / 属实 / 半真半假 / 证据不足**。
 
