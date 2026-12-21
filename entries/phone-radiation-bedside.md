@@ -5,9 +5,9 @@ status: 谣言
 tags: [辟谣, 健康, 辐射]
 updated: 2026-12-12
 sources:
-  - 科普中国·科学辟谣《从手机辐射到 Wi-Fi 伤身，真的靠谱吗？揭开「电器辐射」的真相》· 2026-11-02
-  - 德国联邦辐射防护办公室（BfS）《Three new studies commissioned by the WHO: No evidence of health risks associated with mobile phone use》· 2024-10-15
-  - 世界卫生组织（WHO）· Electromagnetic fields 健康主题页 · 访问于 2026-11-11
+  - 科普中国·科学辟谣《从手机辐射到 Wi-Fi 伤身，真的靠谱吗？揭开「电器辐射」的真相》· 2026-11-02 · https://piyao.kepuchina.cn/rumor/rumorDetail?id=EwVk
+  - 德国联邦辐射防护办公室（BfS）《Three new studies commissioned by the WHO: No evidence of health risks associated with mobile phone use》· 2024-10-15（链接待核：2026-12-21 抓取返回 403）
+  - 世界卫生组织（WHO）· Electromagnetic fields（Q&A）· 访问于 2026-11-11 · https://www.who.int/news-room/questions-and-answers/item/electromagnetic-fields
 ---
 
 # 手机放枕边会致癌吗？
