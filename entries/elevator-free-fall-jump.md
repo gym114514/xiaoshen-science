@@ -7,7 +7,7 @@ updated: 2026-11-10
 sources:
   - 科普中国资源服务（来源：同行视界）《电梯突然下坠，按亮所有楼层能保命吗》· 2026-09-05 · https://cloud.kepuchina.cn/h5/detail?id=7495527589111877632
   - 科普中国网《[科普中国]-电梯限速器》· 2021-12-31 · https://www.kepuchina.cn/article/articleinfo?business_type=100&classify=0&ar_id=312564
-  - 国家市场监督管理总局《关于2025年全国特种设备安全状况的通报》（国市监特设发〔2026〕46号）· 2026-04-08
+  - 国家市场监督管理总局《关于2025年全国特种设备安全状况的通报》（国市监特设发〔2026〕46号）· 2026-04-08 · https://www.samr.gov.cn/tzsbj/qktb/tb/art/2026/art_2097ad373c6543218a2d3fc110d84caa.html
 ---
 
 # 电梯下坠时跳起来，能保命吗？
