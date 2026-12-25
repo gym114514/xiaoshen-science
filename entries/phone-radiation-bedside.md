@@ -34,7 +34,7 @@ sources:
 
 ### 关键数据
 
-- 世界卫生组织：低于引起组织加热水平的暴露，研究未发现一致的不良健康证据（WHO 电磁场主题页）。
+- 世界卫生组织：低于引起组织加热水平的暴露，研究未发现一致的不良健康证据（WHO Electromagnetic fields Q&A）。
 - 德国联邦辐射防护办公室（BfS）：WHO 委托的三项研究——没有证据显示日常手机使用与健康风险相关。
 - 科普中国·科学辟谣：手机、Wi-Fi、微波炉主要是非电离辐射，能量远低于 X 光、CT。
 
@@ -56,7 +56,7 @@ sources:
 
 1. 科普中国·科学辟谣《从手机辐射到 Wi-Fi 伤身，真的靠谱吗？揭开「电器辐射」的真相》· 2026-11-02
 2. 德国联邦辐射防护办公室（BfS）《Three new studies commissioned by the WHO: No evidence of health risks associated with mobile phone use》· 2024-10-15
-3. 世界卫生组织（WHO）· Electromagnetic fields 健康主题页（访问于 2026-11-11）
+3. 世界卫生组织（WHO）· Electromagnetic fields（Q&A）· 访问于 2026-11-11
 
 > 说明：本条不否认「过度使用手机影响睡眠/视力」这类真实问题，只讨论「放枕边是否致癌」这个具体说法。限值标准转引自科普中国，引用时以标准原文为准。
 
